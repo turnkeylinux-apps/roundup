@@ -1,3 +1,11 @@
+turnkey-roundup-19.1 (1) turnkey; urgency=medium
+
+  * Ask for the tracker address during setup and retain it when reconfiguring,
+    so visitors reach the server rather than an example domain.
+  * Keep headless setup protected until the owner supplies the tracker address.
+
+ -- Liraz Siri <liraz@liraz.org>  Sat, 28 Nov 2026 07:40:00 +0000
+
 turnkey-roundup-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
